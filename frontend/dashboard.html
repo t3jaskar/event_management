@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Dashboard</h2>
+
+  <button onclick="logout()">Logout</button>
+
+  <h3>Create Event</h3>
+
+  <input id="title" placeholder="Title" />
+  <input id="description" placeholder="Description" />
+  <input id="date" type="date" />
+  <input id="time" type="time" />
+  <input id="location" placeholder="Location" />
+  <input id="category" placeholder="Category" />
+  <input id="price" placeholder="Price" />
+
+  <button onclick="createNewEvent()">Create Event</button>
+
+  <h3>Events</h3>
+  <div id="events"></div>\
+  <h3>My Registrations</h3>
+<div id="myRegistrations"></div>
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
